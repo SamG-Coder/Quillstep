@@ -1,0 +1,10 @@
+/build/
+/dist/
+/.vs/
+*.qsmodel
+*.zip
+*.user
+__pycache__/
+*.pyc
+node_modules/
+.env

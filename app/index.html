@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Quillstep</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<aside id="sidebar">
+  <div id="brand"><span id="mark">/*MARK*/</span>Quillstep</div>
+  <button id="new" class="primary" title="New draft (Ctrl+N)"><i data-icon="plus"></i>New draft<kbd>Ctrl N</kbd></button>
+  <label id="filter"><i data-icon="search"></i><input type="search" autocomplete="off" placeholder="Search drafts" id="query" aria-label="Search drafts"><kbd>Ctrl K</kbd></label>
+  <div class="section"><span>Drafts</span><button id="import" title="Import text as a new draft (Ctrl+O)" aria-label="Import text"><i data-icon="import"></i></button></div>
+  <div id="drafts" aria-label="Drafts"></div>
+  <nav>
+    <button id="vocabulary"><i data-icon="book"></i>Vocabulary</button>
+    <button id="settings"><i data-icon="settings"></i>Settings</button>
+    <button id="help"><i data-icon="keyboard"></i>Keyboard shortcuts</button>
+  </nav>
+</aside>
+<div id="scrim"></div>
+<main>
+  <header>
+    <button id="sidebarToggle" title="Toggle sidebar (Ctrl+B)" aria-label="Toggle sidebar"><i data-icon="panel"></i></button>
+    <span class="divider"></span>
+    <span id="saveStatus" role="status"></span>
+    <div class="spacer"></div>
+    <button id="copy" title="Copy title and text"><i data-icon="copy"></i>Copy</button>
+    <button id="export" class="outline" title="Export as text (Ctrl+Shift+S)"><i data-icon="export"></i>Export</button>
+    <button id="more" title="Draft options" aria-expanded="false" aria-label="Draft options"><i data-icon="more"></i></button>
+    <div id="menu" class="popup" hidden>
+      <button id="coverToggle"><i data-icon="image"></i><span>Hide cover</span></button>
+      <button id="duplicate"><i data-icon="copy"></i>Duplicate</button>
+      <button id="delete" class="danger"><i data-icon="trash"></i>Delete draft</button>
+    </div>
+  </header>
+  <div id="scroll">
+    <article>
+      <div id="cover" role="img" aria-label="Sunrise over a mountain lake"></div>
+      <input id="title" maxlength="150" autocomplete="off" placeholder="Untitled draft" aria-label="Draft title" spellcheck="false">
+      <div id="writing">
+        <textarea id="body" aria-label="Draft text" placeholder="Start writing…" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="500000"></textarea>
+        <div id="ghost" aria-hidden="true"><span></span><em></em></div>
+      </div>
+    </article>
+  </div>
+  <div id="predictionArea">
+    <div id="suggestions" role="group" aria-label="Word suggestions">
+      <i data-icon="spark"></i>
+      <div id="choices" aria-live="polite"></div>
+      <button id="dismiss" aria-label="Dismiss suggestions" title="Dismiss suggestions (Esc)"><i data-icon="x"></i></button>
+    </div>
+  </div>
+  <footer><span id="count"></span><div class="spacer"></div>
+    <button id="engine" title="Prediction settings"><span class="status-dot"></span><span>Starting model…</span></button>
+    <span class="divider"></span><button id="privacy" title="Privacy and learning"><i data-icon="lock"></i>On device</button>
+  </footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <div class="dialog-heading"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close"><i data-icon="x"></i></button></div>
+  <div id="dialogBody"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script>/*LOGIC*/</script>
+<script>/*ART*/</script>
+<script>/*UI*/</script>
+</body>
+</html>
